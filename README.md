@@ -21,6 +21,8 @@ $env:PLAYWRIGHT_BROWSERS_PATH="$HOME\.playwright-browsers"
 
 `테스트케이스.xlsx`의 TC 시트를 읽어 두 빌드에서 차례로 실행하고, `results\(날짜_시간)\`에 결과표(`테스트결과.xlsx`), 결과 요약과 버그 리포트 초안(`결과.md`), 실패 화면 스크린샷을 남깁니다. 쓸 수 있는 문장은 엑셀의 '작성 방법' 시트에 있습니다.
 
+`테스트 실행.bat`을 더블클릭하면 됩니다(끝나면 창이 멈춰서 결과를 볼 수 있음). 명령어로는:
+
 ```powershell
 .\.venv\Scripts\python.exe run_tests.py
 ```
