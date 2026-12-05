@@ -30,7 +30,7 @@
 - **기대 결과:** 검색이 실행되지 않고, 오류 안내가 보인다
 - **실제 결과:** 검색은 실행되지 않지만(상품 목록 그대로, 서버 요청 없음) 오류 안내도, 입력칸 표시 변화도 없다
 - **참고:** 이 조건은 Sprint 5 사용자 스토리에서 빠져 있다. Sprint 5가 이전 기능을 이어받는다고 적혀 있어 Sprint 2 기준을 적용했다. 사양 답변에 따라 결함이 아닐 수 있다.
-- **스크린샷:** [일반판](results/20261205/일반판_TC-PO06-1.png), [Bug Hunting판](results/20261205/BugHunting판_TC-PO06-1.png)
+- **스크린샷:** [일반판](results/20261205/일반판/TC-PO06-1/03_확인%20시점.png), [Bug Hunting판](results/20261205/BugHunting판/TC-PO06-1/03_확인%20시점.png)
 
 ## D2. 상품 수량이 99에서 막힌다
 
@@ -44,7 +44,7 @@
 - **기대 결과:** 수량 = 999999999
 - **실제 결과:** 수량 = 99. 100 이상을 입력해도 99로 바뀐다. 일반판은 99에서 + 를 누르면 "You can order at most 99 of this product." 팝업이 뜬다 (TC-PD07-2 통과로 확인)
 - **참고:** 99가 의도된 제한이면 사양서 수정 대상이다.
-- **스크린샷:** [일반판](results/20261205/일반판_TC-PD07-1.png), [Bug Hunting판](results/20261205/BugHunting판_TC-PD07-1.png)
+- **스크린샷:** [일반판](results/20261205/일반판/TC-PD07-1/04_확인%20시점.png), [Bug Hunting판](results/20261205/BugHunting판/TC-PD07-1/04_확인%20시점.png)
 
 ## D3. + 버튼을 눌러도 수량이 늘지 않는다
 
@@ -56,7 +56,7 @@
   2. + 누르기
 - **기대 결과:** 수량 = 2
 - **실제 결과:** 수량 = 1. 3초 간격으로 세 번 눌러도 1 그대로다
-- **스크린샷:** [Bug Hunting판](results/20261205/BugHunting판_TC-PD04-1.png)
+- **스크린샷:** [Bug Hunting판](results/20261205/BugHunting판/TC-PD04-1/02_+%20누르기.png)
 
 ## D4. 장바구니 담기를 누르면 오류 팝업이 뜬다
 
@@ -69,7 +69,7 @@
 - **기대 결과:** "Product added to shopping cart." 안내가 보인다
 - **실제 결과:** "Oeps, something went wrong." 팝업이 뜬다
 - **참고:** 공식 문서의 Sprint 5 (with bugs) 설명에 "장바구니 등 일부 Sprint 5 기능이 빠져 있다"고 적혀 있다. 알려진 빌드 제약일 수 있어, 직접 찾은 미지의 결함으로 세지 않는다.
-- **스크린샷:** [Bug Hunting판](results/20261205/BugHunting판_TC-PD08-1.png)
+- **스크린샷:** [Bug Hunting판](results/20261205/BugHunting판/TC-PD08-1/02_Add%20to%20cart%20누르기.png)
 
 ## D5. 수량 99에서 + 를 눌러도 최대 수량 안내 팝업이 뜨지 않는다
 
@@ -83,4 +83,4 @@
 - **기대 결과:** "You can order at most 99 of this product." 팝업이 보인다 (일반판 동작 기준)
 - **실제 결과:** 팝업이 뜨지 않는다
 - **참고:** D3(+ 버튼 무반응)과 같은 원인일 수 있다. D3이 고쳐지면 다시 확인한다.
-- **스크린샷:** [Bug Hunting판](results/20261205/BugHunting판_TC-PD07-2.png)
+- **스크린샷:** [Bug Hunting판](results/20261205/BugHunting판/TC-PD07-2/03_+%20누르기.png)
