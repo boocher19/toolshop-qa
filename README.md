@@ -23,7 +23,7 @@ $env:PLAYWRIGHT_BROWSERS_PATH="$HOME\.playwright-browsers"
 
 실패하거나 확인이 필요한 TC는 **단계별 캡처**가 `(빌드)\(TC 번호)\00_홈 화면 열기.png, 01_(순서).png, …, 확인 시점.png`로 남습니다. 순서마다 찍기 때문에 금방 사라지는 팝업도 기록됩니다. 결과표의 결과 칸을 누르면 그 폴더가 열립니다. 쓸 수 있는 문장은 엑셀의 '작성 방법' 시트에 있습니다.
 
-`테스트 실행.bat`을 더블클릭하면 됩니다(끝나면 창이 멈춰서 결과를 볼 수 있음). 명령어로는:
+`테스트 실행.bat`을 더블클릭하면 됩니다(끝나면 창이 멈춰서 결과를 볼 수 있음). 폴더 위치와 상관없이 실행됩니다. GitHub에서 내려받아 처음 실행하면 `.venv`를 만들고 필요한 패키지와 브라우저(Chromium)를 자동으로 설치합니다(몇 분 걸림). [Python 3.13](https://www.python.org/downloads/)만 미리 설치해 두면 됩니다. 명령어로는:
 
 ```powershell
 .\.venv\Scripts\python.exe run_tests.py
